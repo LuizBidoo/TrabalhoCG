@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Trabalho CG - Mundinho</title>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gl-matrix/2.8.1/gl-matrix-min.js"></script>
+</head>
+<body>
+    <canvas id="canvas" width="800" height="800">
+        WebGL não é suportado!
+    </canvas>
+    <h1>coisas:</h1>
+    <div>
+        raio: <input type="range" id="x">
+        <label>Slices: <input type="range" id="y" min="0" max="100" value="40"></label>
+        <label>Stacks: <input type="range" id="z" min="0" max="100" value="40"></label>
+        <button id="button-stop"> PARA </button>
+    </div>
+    <script src="index.js"></script>
+</body>
+</html>
